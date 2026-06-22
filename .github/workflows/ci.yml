@@ -25,3 +25,7 @@ jobs:
       - name: Ejecutar pruebas
         run: |
           pytest
+
+      - name: Construir imagen Docker
+        run: |
+          docker build -t product-api .
